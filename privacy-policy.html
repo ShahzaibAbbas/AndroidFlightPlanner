@@ -77,6 +77,15 @@
       border-radius: 14px;
     }
 
+    .summary h2 {
+      margin: 0;
+      padding: 0;
+      border: 0;
+      color: inherit;
+      font-size: inherit;
+      line-height: inherit;
+    }
+
     a {
       color: var(--accent);
     }
@@ -86,22 +95,22 @@
   <main>
     <article>
       <h1>Android Flight Planner Privacy Policy</h1>
-      <p class="meta">Last updated: March 13, 2026</p>
+      <p class="meta">Last updated: <time datetime="2026-03-13">March 13, 2026</time></p>
 
       <p>
         This privacy policy explains how Android Flight Planner ("the app")
         handles user and device data.
       </p>
 
-      <div class="summary">
-        <strong>Summary</strong>
+      <section class="summary" aria-labelledby="summary-heading">
+        <h2 id="summary-heading">Summary</h2>
         <ul>
           <li>The app does not sell your personal data.</li>
           <li>Most mission, log, configuration, and media data stays on your device unless you choose to upload, sync, or share it.</li>
           <li>The app may access location, Bluetooth, USB, network, and local storage so it can connect to aircraft hardware, use maps and online resources, and save or import files.</li>
           <li>The app includes anonymous usage and crash analytics that can be disabled in the app settings under <code>Config &gt; Planner &gt; OptOut Anon Stats</code>.</li>
         </ul>
-      </div>
+      </section>
 
       <h2>Information the app may access</h2>
       <p>Depending on the features you use, the app may access:</p>
